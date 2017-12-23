@@ -79,6 +79,7 @@ You can also concatenate numbers to strings! Keep in mind that as long as one of
   "5apples"
 > "My favorite number is " + 18
   "My favorite number is 18"
+```
 
 ### 1.5 - Variables
 A variable is used to store information in a program. You can think of a variable as a box, and we can store data inside the box. The box has a specific name that the developer chooses. Variable names should be specific and relevant so other developers can easily understand what information it is storing.
