@@ -1,4 +1,4 @@
-### Lessons
+# Lessons
 
 ##### Javascript
 * [1 - Intro to Javascript](https://github.com/cppignite/web_dev_lessons/wiki/Intro-to-Javascript)
