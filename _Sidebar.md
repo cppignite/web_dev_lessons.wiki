@@ -1,4 +1,4 @@
-## Lessons
+### Lessons
 ### HTML
 ### CSS
 ### Javascript
